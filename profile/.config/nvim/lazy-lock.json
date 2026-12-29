@@ -1,0 +1,82 @@
+{
+  "Comment.nvim": {
+    "branch": "master",
+    "commit": "e30b7f2008e52442154b66f7c519bfd2f1e32acb"
+  },
+  "LuaSnip": {
+    "branch": "master",
+    "commit": "8f449f085441b134cc7c14f7b4cb55b881f6871a"
+  },
+  "codecompanion.nvim": {
+    "branch": "main",
+    "commit": "6794c8bcbe9e8614588749cafb5de29d7fa57c3b"
+  },
+  "diffview.nvim": {
+    "branch": "main",
+    "commit": "4516612fe98ff56ae0415a259ff6361a89419b0a"
+  },
+  "friendly-snippets": {
+    "branch": "main",
+    "commit": "7a1c9f7897a4eb078b157a04c7af81e5869215b1"
+  },
+  "gitsigns.nvim": {
+    "branch": "main",
+    "commit": "af9d944f1975414b5642cc189fb80af65f04d547"
+  },
+  "lazy.nvim": {
+    "branch": "main",
+    "commit": "bd97f99410c0297f142a22fed82620876ac78a49"
+  },
+  "markdown-preview.nvim": {
+    "branch": "master",
+    "commit": "89c74770e585bf0bd9863892b1e6c3a98a0e610a"
+  },
+  "nvim-autopairs": {
+    "branch": "master",
+    "commit": "f44225babc62e66ab77e4a9ab3af5223cbe518e4"
+  },
+  "nvim-colorizer.lua": {
+    "branch": "master",
+    "commit": "72a05f62c52241bc7441c820eb53946f92b2e6a4"
+  },
+  "nvim-treesitter": {
+    "branch": "main",
+    "commit": "46378f2964dad5cbbfb2f35a6035561f782f4e30"
+  },
+  "nvim-web-devicons": {
+    "branch": "master",
+    "commit": "567ab1b3bf6c4ee39ed80e3ef0bf2514df0923f3"
+  },
+  "opencode.nvim": {
+    "branch": "main",
+    "commit": "68aede422dfe223db5f5f17cb5770afd325d6da1"
+  },
+  "plenary.nvim": {
+    "branch": "master",
+    "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b"
+  },
+  "ranger.nvim": {
+    "branch": "main",
+    "commit": "fd2cc999f3ef88f7cdcbcad5f26000c52b16c489"
+  },
+  "render-markdown.nvim": {
+    "branch": "main",
+    "commit": "980585a14875971b375d7736e1ac35152834fce0"
+  },
+  "snacks.nvim": {
+    "branch": "main",
+    "commit": "f0b53692ffae53647b2cfd2627e8d9254994fa04"
+  },
+  "trouble.nvim": {
+    "branch": "main",
+    "commit": "2013559c707ee997a205b29fb21cdde058bb9ad7"
+  },
+  "vellum.nvim": {
+    "branch": "main",
+    "commit": "4ec5d4979f7d3fb08a799a432a71b4c7feee9144"
+  },
+  "which-key.nvim": {
+    "branch": "main",
+    "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a"
+  }
+}

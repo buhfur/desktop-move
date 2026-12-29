@@ -1,0 +1,5 @@
+#!/bin/sh
+if [ -n "${WAYLAND_DISPLAY:-}" ] && command -v wl-copy >/dev/null; then
+    exec wl-copy
+fi
+exec xclip -in -selection clipboard

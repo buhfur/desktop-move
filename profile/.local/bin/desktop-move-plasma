@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Apply in the target user's live Plasma session; retry on next login after a failure."""
+import json
+import os
+import shutil
+import subprocess
+import sys
+from datetime import datetime
+from pathlib import Path
+
+home = Path.home()
+state = home / ".local/state/desktop-move"
+stamp = state / "plasma-layout-v1.applied"
+if stamp.exists() and "--apply" not in sys.argv:
+    sys.exit(0)
+if "KDE" not in os.environ.get("XDG_CURRENT_DESKTOP", ""):
+    sys.exit("Log in to Plasma before applying the desktop.")
+images = home / ".local/share/wallpapers/SageMist/contents/images"
+if not (images / "1080x1920.jpg").is_file():
+    sys.exit("Wallpaper assets missing: complete the full desktop-move install first.")
+
+def run(*args):
+    return subprocess.check_output(args, text=True).strip()
+
+writer = shutil.which("kwriteconfig6") or shutil.which("kwriteconfig5")
+reader = shutil.which("kreadconfig6") or shutil.which("kreadconfig5")
+if not reader or not writer:
+    sys.exit("Missing KDE configuration tools.")
+for name in ("org.kde.plasmashell", "org.kde.KWin"):
+    run("gdbus", "wait", "--session", "--timeout", "60", name)
+backup = state / "backups" / ("plasma-" + datetime.now().strftime("%Y%m%dT%H%M%S.%f"))
+backup.mkdir(parents=True, mode=0o700)
+for name in ["plasma-org.kde.plasma.desktop-appletsrc","kdeglobals","plasmarc","kwinrc",
+             "kwinrulesrc","plasmashellrc","kglobalshortcutsrc","kdedefaults"]:
+    p = home / ".config" / name
+    if p.is_file(): shutil.copy2(p, backup / name)
+    elif p.is_dir(): shutil.copytree(p, backup / name)
+run("plasma-apply-lookandfeel", "--apply", "local.sagegreen.desktop")
+run("plasma-apply-colorscheme", "SageGreen")
+run("plasma-apply-desktoptheme", "SageGreen")
+
+def write(file, group, key, value):
+    run(writer, "--file", file, "--group", group, "--key", key, value)
+
+rule = "kitty-start-maximized"
+rules = run(reader,"--file","kwinrulesrc","--group","General","--key","rules").split(",")
+rules = [x for x in rules if x]
+if rule not in rules: rules.append(rule)
+write("kwinrulesrc","General","rules", ",".join(rules))
+write("kwinrulesrc","General","count",str(len(rules)))
+for k,v in {"Description":"Start Kitty maximized","wmclass":"kitty","wmclassmatch":"1",
+            "maximizehoriz":"true","maximizevert":"true","maximizehorizrule":"3","maximizevertrule":"3"}.items():
+    write("kwinrulesrc",rule,k,v)
+for group,key,value in [("Compositing","LatencyPolicy","Low"),("Compositing","WindowsBlockCompositing","false"),
+                        ("Plugins","blurEnabled","true"),("Plugins","kwin4_effect_translucencyEnabled","true"),
+                        ("Tiling","padding","4"),("Windows","FocusStealingPreventionLevel","0")]:
+    write("kwinrc",group,key,value)
+run("gdbus","call","--session","--dest","org.kde.KWin","--object-path","/KWin","--method","org.kde.KWin.reconfigure")
+script = "var WALL_ROOT=" + json.dumps(images.as_uri()+"/") + ";\n" + (home/".local/share/desktop-move/layout.js").read_text()
+out = run("gdbus","call","--session","--dest","org.kde.plasmashell","--object-path","/PlasmaShell",
+          "--method","org.kde.PlasmaShell.evaluateScript",script)
+if "SAGE_LAYOUT_OK" not in out:
+    sys.exit("Layout application failed: " + out)
+stamp.touch()
+print("Sage desktop applied. Prior Plasma configuration:", backup)

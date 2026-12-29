@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Id": "SageGreen",
+        "Name": "Sage Green",
+        "Description": "Sage-colored panels and widgets using Breeze artwork.",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

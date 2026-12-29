@@ -1,0 +1,109 @@
+/**
+ * @name Sage Green
+ * @description A dark eucalyptus chat surface with pale sage controls, matching KDE and Kitty.
+ * @author Local Desktop
+ * @version 1.0.0
+ */
+
+:root,
+:root.visual-refresh,
+:root:is(.theme-dark, .theme-light, .theme-darker, .theme-midnight),
+.visual-refresh :is(.theme-dark, .theme-light, .theme-darker, .theme-midnight) {
+    color-scheme: dark;
+    --sage-rail: #19211b;
+    --sage-chat: #202821;
+    --sage-sidebar: #29332b;
+    --sage-surface: #303b32;
+    --sage-raised: #354538;
+    --sage-border: #465348;
+    --sage-selection: #455b46;
+    --sage-text: #dce5d6;
+    --sage-bright: #eef3e9;
+    --sage-muted: #b4c2b0;
+    --sage-accent: #afc99e;
+    --sage-hover: #c7dfb5;
+    --sage-link: #a5d2bc;
+
+    --app-frame-background: var(--sage-rail);
+    --background-base-lowest: var(--sage-rail) !important;
+    --background-base-lower: var(--sage-sidebar) !important;
+    --background-base-low: var(--sage-chat) !important;
+    --background-primary: var(--sage-chat);
+    --background-secondary: var(--sage-sidebar);
+    --background-secondary-alt: var(--sage-surface);
+    --background-tertiary: var(--sage-rail);
+    --background-floating: var(--sage-surface);
+    --background-surface-high: var(--sage-surface);
+    --background-surface-higher: var(--sage-raised);
+    --background-surface-highest: var(--sage-selection);
+    --bg-surface-raised: var(--sage-surface);
+    --background-gradient-highest: var(--sage-sidebar);
+    --background-accent: var(--sage-selection);
+    --home-background: var(--sage-chat);
+    --chat-background: var(--sage-chat);
+    --chat-background-default: var(--sage-chat);
+    --chat-border: var(--sage-border);
+    --card-background-default: var(--sage-surface);
+    --background-code: var(--sage-rail);
+
+    --header-primary: var(--sage-bright);
+    --header-secondary: var(--sage-muted);
+    --text-default: var(--sage-text);
+    --text-normal: var(--sage-text);
+    --text-strong: var(--sage-bright);
+    --text-muted: var(--sage-muted);
+    --text-subtle: var(--sage-muted);
+    --text-brand: var(--sage-accent);
+    --text-link: var(--sage-link);
+    --channels-default: var(--sage-muted);
+    --chat-text-muted: var(--sage-muted);
+    --icon-default: var(--sage-text);
+    --icon-muted: var(--sage-muted);
+    --icon-subtle: var(--sage-muted);
+    --icon-strong: var(--sage-bright);
+    --interactive-text-default: var(--sage-muted);
+    --interactive-text-hover: var(--sage-bright);
+    --interactive-text-active: var(--sage-bright);
+    --interactive-icon-default: var(--sage-muted);
+    --interactive-icon-hover: var(--sage-hover);
+    --interactive-icon-active: var(--sage-bright);
+    --interactive-background-hover: var(--sage-surface);
+    --interactive-background-selected: var(--sage-selection);
+    --interactive-background-active: var(--sage-selection);
+    --background-mod-subtle: #afc99e0d;
+    --background-mod-muted: #afc99e15;
+    --background-mod-normal: #afc99e22;
+    --background-mod-strong: #afc99e35;
+    --border-subtle: #afc99e20;
+    --border-muted: #afc99e30;
+    --border-normal: var(--sage-border);
+    --border-strong: #849583;
+
+    --input-background-default: var(--sage-surface);
+    --input-border-default: var(--sage-border);
+    --input-text-default: var(--sage-text);
+    --input-placeholder-text-default: var(--sage-muted);
+    --channel-text-area-placeholder: var(--sage-muted);
+    --channeltextarea-background: var(--sage-surface);
+    --control-primary-background-default: var(--sage-accent);
+    --control-primary-background-hover: var(--sage-hover);
+    --control-primary-background-active: #9bb88a;
+    --control-primary-text-default: var(--sage-rail);
+    --control-primary-text-hover: var(--sage-rail);
+    --control-primary-text-active: var(--sage-rail);
+    --control-secondary-background-default: var(--sage-raised);
+    --control-secondary-background-hover: var(--sage-selection);
+    --control-secondary-text-default: var(--sage-text);
+    --control-secondary-text-hover: var(--sage-bright);
+    --control-brand-foreground: var(--sage-accent);
+    --control-brand-foreground-new: var(--sage-accent);
+    --focus-primary: var(--sage-accent);
+    --message-background-hover: #afc99e0a;
+    --message-mentioned-background-default: #afc99e19;
+    --message-mentioned-background-hover: #afc99e26;
+    --scrollbar-thin-thumb: var(--sage-border);
+    --scrollbar-auto-thumb: var(--sage-border);
+    --scrollbar-auto-track: var(--sage-rail);
+}
+
+::selection { background: #455b46; color: #eef3e9; }

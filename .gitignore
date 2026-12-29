@@ -1,0 +1,12 @@
+__pycache__/
+*.py[co]
+*.log
+.env
+.env.*
+.exports
+.zsh_history
+*.zwc
+.zcompdump*
+.git-credentials
+sessionData/
+Crashpad/

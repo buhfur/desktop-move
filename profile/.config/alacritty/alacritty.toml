@@ -1,0 +1,19 @@
+# Alacritty Configuration - Iosevka + Gruvbox Dark (imported)
+
+import = ["~/.config/alacritty/themes/themes/gruvbox_dark.toml"]
+
+[window]
+opacity = 0.99
+decorations = "full"
+startup_mode = "Maximized"
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[font]
+normal = { family = "Iosevka Nerd Font Mono", style = "Regular" }
+bold = { family = "Iosevka Nerd Font Mono", style = "Bold" }
+italic = { family = "Iosevka Nerd Font Mono", style = "Italic" }
+bold_italic = { family = "Iosevka Nerd Font Mono", style = "Bold Italic" }
+size = 13.0

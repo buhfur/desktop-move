@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "local.sagegreen.desktop",
+        "Name": "Sage Green",
+        "Description": "A dark eucalyptus desktop with sage accents and misty Smoky Mountain ridges.",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "Version": "1.0"
+    },
+    "X-Plasma-MainScript": "defaults",
+    "KPackageStructure": "Plasma/LookAndFeel"
+}

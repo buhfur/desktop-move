@@ -1,0 +1,42 @@
+{
+  "IosevkaNerdFontMono-Regular.ttf": {
+    "sha256": "208be07f3155b7f1d0b33deaff4d675ae1fa1f59fb7d660b39279e21bcecf06a",
+    "url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/v3.4.0/patched-fonts/Iosevka/IosevkaNerdFontMono-Regular.ttf"
+  },
+  "IosevkaNerdFontMono-Bold.ttf": {
+    "sha256": "1b3db498468f655d9043ebbc1e29b5f822f415dc5817af9dc0e42843d0a4ed53",
+    "url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/v3.4.0/patched-fonts/Iosevka/IosevkaNerdFontMono-Bold.ttf"
+  },
+  "IosevkaNerdFontMono-Italic.ttf": {
+    "sha256": "013bc2aae933f17596ee1975575d240c6cb47c11421b81993188bef6d5bd37d5",
+    "url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/v3.4.0/patched-fonts/Iosevka/IosevkaNerdFontMono-Italic.ttf"
+  },
+  "IosevkaNerdFontMono-BoldItalic.ttf": {
+    "sha256": "c533c954b90bc04abe2b672056cf232bd4d6f14bf7d3e8c78ef0f670585964b0",
+    "url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/v3.4.0/patched-fonts/Iosevka/IosevkaNerdFontMono-BoldItalic.ttf"
+  },
+  "sage-original.jpg": {
+    "url": "https://www.nps.gov/common/uploads/structured_data/3C80EC37-1DD8-B71B-0B87F63E8B030D15.jpg",
+    "sha256": "abbd41673b1cdcc911052069394e9c181db04dd383a585bb045bdb45512d8eb8"
+  },
+  "nvim-linux-x86_64.tar.gz": {
+    "url": "https://github.com/neovim/neovim/releases/download/v0.12.4/nvim-linux-x86_64.tar.gz",
+    "fallback": "https://api.github.com/repos/neovim/neovim/releases/assets/467170630",
+    "sha256": "012bf3fcac5ade43914df3f174668bf64d05e049a4f032a388c027b1ebd78628"
+  },
+  "nvim-linux-arm64.tar.gz": {
+    "url": "https://github.com/neovim/neovim/releases/download/v0.12.4/nvim-linux-arm64.tar.gz",
+    "fallback": "https://api.github.com/repos/neovim/neovim/releases/assets/467170628",
+    "sha256": "ceb7e88c6b681f0515d135dcdfad54f5eb4373b25ce6172197cd9a69c758063f"
+  },
+  "starship-x86_64-unknown-linux-musl.tar.gz": {
+    "url": "https://github.com/starship/starship/releases/download/v1.23.0/starship-x86_64-unknown-linux-musl.tar.gz",
+    "fallback": "https://api.github.com/repos/starship/starship/releases/assets/249905157",
+    "sha256": "8d06d2cc67aedd6316ff58ab679fb80cded0d85de1dcd5727df0633d35356d57"
+  },
+  "starship-aarch64-unknown-linux-musl.tar.gz": {
+    "url": "https://github.com/starship/starship/releases/download/v1.23.0/starship-aarch64-unknown-linux-musl.tar.gz",
+    "fallback": "https://api.github.com/repos/starship/starship/releases/assets/249905168",
+    "sha256": "d37040138c68b5f3334bbe16d4615f0a83829deebecc5d014e779c302e8270d8"
+  }
+}

@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Id": "SageMist",
+        "Name": "Sage Mist",
+        "Description": "Fog lifting from forested ridges in Great Smoky Mountains National Park. Photograph by Kristina Plaas, adapted with a sage color grade.",
+        "Authors": [
+            {
+                "Name": "Kristina Plaas"
+            }
+        ],
+        "Website": "https://www.nps.gov/grsm/index.htm"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": {
+        "Dark": "#afc99e",
+        "Light": "#455b46"
+    },
+    "KPackageStructure": "Wallpaper/Images"
+}
